@@ -29,4 +29,4 @@ Ciara Washington
 
 ## AI Usage
 
-AI helped with ideas for the package development, code correction, and troubleshooting
+AI helped with ideas for the package/dataset development, code correction, and troubleshooting
