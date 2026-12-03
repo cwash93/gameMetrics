@@ -4,22 +4,29 @@
 <!-- badges: start -->
 <!-- badges: end -->
 
-The goal of gameMetrics is to ...
+The goal of gameMetrics is to analyze game sales data.
 
 ## Installation
 
 You can install the development version of gameMetrics like so:
 
 ``` r
-# FILL THIS IN! HOW CAN PEOPLE INSTALL YOUR DEV PACKAGE?
-```
+install.packages("devtools")
 
-## Example
+devtools::install_github("cwash93/gameMetrics")
 
-This is a basic example which shows you how to solve a common problem:
-
-``` r
 library(gameMetrics)
-## basic example code
 ```
+## Functions Included
 
+example_games() creates a video game dataset,
+top_games() ranks games by sales,
+platform_sales() summary and visualization of platform sales,
+game_reports() S3 sales report,
+
+## Author
+Ciara Washington
+
+## AI Usage
+
+AI helped with ideas for the package development, code correction, and troubleshooting
