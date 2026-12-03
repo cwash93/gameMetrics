@@ -1,0 +1,21 @@
+Package: gameMetrics
+Title: Simple Video Game Sales Analysis
+Version: 0.1.0
+Authors@R:
+    person("Ciara", "Washington",
+           email = "ciaraw@usf.edu",
+           role = c("aut", "cre"))
+Description: Provides simple functions for ranking video games,
+    comparing platform sales, and summarizing video game sales data.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Imports:
+    ggplot2,
+    stats,
+    utils
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+URL: https://github.com/cwash93/gameMetrics
+BugReports: https://github.com/cwash93/gameMetrics/issues
+Config/roxygen2/version: 8.1.2

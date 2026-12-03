@@ -1,28 +1,25 @@
+
 # gameMetrics
 
-## Overview
+<!-- badges: start -->
+<!-- badges: end -->
 
-gameMetrics is a simple package for analyzing video game sales data. It allows users to identify top-selling games, compare gaming platforms, and generate basic sales reports.
+The goal of gameMetrics is to ...
 
-## Functions
+## Installation
 
-| Function | Description |
-|---|---|
-| `example_games()` | Creates a sample video game dataset. |
-| `top_games()` | Ranks video games by global sales. |
-| `platform_sales()` | Summarizes and visualizes platform sales. |
-| `game_report()` | Creates an S3 sales report. |
+You can install the development version of gameMetrics like so:
 
-## Author
+``` r
+# FILL THIS IN! HOW CAN PEOPLE INSTALL YOUR DEV PACKAGE?
+```
 
-Ciara Washington
+## Example
 
-University of South Florida
+This is a basic example which shows you how to solve a common problem:
 
-## License
+``` r
+library(gameMetrics)
+## basic example code
+```
 
-MIT License
-
-## AI Acknowledgment
-
-AI was used to assist with package development, documentation, and troubleshooting.
