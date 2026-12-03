@@ -1,6 +1,4 @@
 # gameMetrics
-R Programming Final
-# gameMetrics
 
 ## Overview
 
